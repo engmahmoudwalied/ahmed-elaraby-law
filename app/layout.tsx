@@ -30,6 +30,10 @@ export const metadata: Metadata = {
     "محامي قضايا مدنية",
     "استشارة قانونية",
     "محامي في مصر",
+    "محامي قنا",
+    "محامي أبوتشت",
+    "محامي في أبوتشت",
+    "مكتب محاماة قنا",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -56,8 +60,15 @@ const jsonLd = {
   description: site.description,
   url: site.url,
   telephone: `+${site.whatsapp}`,
-  areaServed: "EG",
-  address: { "@type": "PostalAddress", addressCountry: "EG", streetAddress: site.address },
+  areaServed: ["أبوتشت", "قنا", "مصر"],
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "أمام البنك الزراعي",
+    addressLocality: site.city,
+    addressRegion: site.region,
+    addressCountry: "EG",
+  },
+  hasMap: site.mapsUrl,
   knowsLanguage: ["ar", "en"],
 };
 

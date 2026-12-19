@@ -11,8 +11,8 @@
   --color-gold-400: #dcbb78;
   --color-gold-500: #c8a160;
   --color-gold-600: #a9823f;
-  --color-base: #0a0a0c;
-  --color-base-200: #0f0f13;
+  --color-canvas: #0a0a0c;
+  --color-canvas-200: #0f0f13;
   --color-ink: #ece8e1;
   --color-muted: #9a958d;
   --color-wa: #1f9d55;
@@ -52,7 +52,7 @@ html {
 }
 
 body {
-  @apply bg-base text-ink font-sans antialiased;
+  @apply bg-canvas text-ink font-sans antialiased;
   overflow-x: clip;
 }
 
@@ -70,13 +70,14 @@ h1, h2, h3 {
   outline-offset: 3px;
 }
 
-.text-gold-shine {
-  background: linear-gradient(90deg, #c8a160 0%, #f5e3b8 25%, #c8a160 50%, #f5e3b8 75%, #c8a160 100%);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: var(--animate-shine);
+/* لون ذهبي بتوهج بينبض — شغال على كل المتصفحات بما فيها Safari على الآيفون */
+.text-gold-glow {
+  color: var(--color-gold-400);
+  animation: glow 3.5s ease-in-out infinite;
+}
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 0 rgba(220, 187, 120, 0); }
+  50% { text-shadow: 0 0 28px rgba(220, 187, 120, 0.45); }
 }
 
 .bg-grain {

@@ -25,9 +25,9 @@ export function Contact() {
     "w-full min-h-12 rounded-xl border border-white/10 bg-night-900 px-4 py-3 text-base text-ink outline-none transition placeholder:text-muted/60 focus:border-gold-500 focus:bg-night-950 focus:ring-4 focus:ring-gold-500/15";
 
   const info = [
-    { icon: "phone", label: "الهاتف وواتساب", value: site.phoneDisplay, href: telLink, ltr: true },
-    { icon: "pin", label: "عنوان المكتب", value: site.address },
-    { icon: "clock", label: "مواعيد العمل", value: site.hours },
+    { icon: "phone", label: "الهاتف وواتساب", value: site.phoneDisplay, href: telLink as string | undefined, ltr: true, external: false },
+    { icon: "pin", label: "عنوان المكتب", value: site.address, href: site.mapsUrl as string | undefined, external: true, ltr: false },
+    { icon: "clock", label: "مواعيد العمل", value: site.hours, href: undefined as string | undefined, external: false, ltr: false },
   ];
 
   return (
@@ -55,7 +55,7 @@ export function Contact() {
                 <span>
                   <small className="block text-sm text-white/55">{i.label}</small>
                   {i.href ? (
-                    <a href={i.href} dir={i.ltr ? "ltr" : undefined} className="text-xl font-bold hover:text-gold-300">
+                    <a href={i.href} dir={i.ltr ? "ltr" : undefined} target={i.external ? "_blank" : undefined} rel={i.external ? "noopener" : undefined} className="text-xl font-bold hover:text-gold-300">
                       {i.value}
                     </a>
                   ) : (

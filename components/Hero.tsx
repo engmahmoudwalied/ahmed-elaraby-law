@@ -22,7 +22,7 @@ export function Hero() {
       <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold-500/10 blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-[1.05fr_1fr]">
-        <div className="pb-12 lg:pb-24">
+        <div className="pb-12 text-center lg:pb-24 lg:text-right">
           <motion.span
             {...item(0)}
             className="inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-white/5 px-4 py-1.5 text-sm text-gold-300"
@@ -37,31 +37,31 @@ export function Hero() {
           <motion.h1 {...item(1)} className="mt-6 text-5xl font-black leading-[1.15] sm:text-6xl lg:text-7xl">
             المستشار
             <br />
-            <span className="text-gold-shine">أحمد العربي</span>
+            <span className="text-gold-glow">أحمد العربي</span>
           </motion.h1>
 
           <motion.p {...item(2)} className="mt-4 font-display text-xl font-bold text-gold-300 sm:text-2xl">
             {site.degree}
           </motion.p>
 
-          <motion.p {...item(3)} className="mt-5 max-w-xl text-lg leading-relaxed text-white/75">
+          <motion.p {...item(3)} className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/75 lg:mx-0">
             استشارات قانونية وتمثيل أمام المحاكم في كل فروع القانون. نسمع مشكلتك كاملة، ونشرح لك موقفك
             القانوني بوضوح، ونتابع قضيتك خطوة بخطوة.
           </motion.p>
 
-          <motion.div {...item(4)} className="mt-9 flex flex-wrap gap-3">
+          <motion.div {...item(4)} className="mx-auto mt-9 grid max-w-md grid-cols-2 gap-3 lg:mx-0 lg:flex lg:max-w-none">
             <a
               href={waLink()}
               target="_blank"
               rel="noopener"
-              className="group inline-flex min-h-13 items-center gap-2.5 rounded-full bg-gold-500 px-7 font-bold text-night-950 shadow-xl shadow-gold-500/20 transition hover:-translate-y-0.5 hover:bg-gold-400"
+              className="group inline-flex min-h-13 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-gold-500 px-3 text-sm font-bold sm:px-7 sm:text-base text-night-950 shadow-xl shadow-gold-500/20 transition hover:-translate-y-0.5 hover:bg-gold-400"
             >
               <WhatsAppIcon />
               كلمني على واتساب
             </a>
             <a
               href={telLink}
-              className="inline-flex min-h-13 items-center gap-2.5 rounded-full border border-white/25 px-7 font-bold transition hover:border-gold-400 hover:bg-white/5"
+              className="inline-flex min-h-13 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/25 px-3 text-sm font-bold sm:px-7 sm:text-base transition hover:border-gold-400 hover:bg-white/5"
             >
               <Icon name="phone" className="size-5" />
               <span dir="ltr">{site.phoneDisplay}</span>
