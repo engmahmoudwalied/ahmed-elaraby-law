@@ -8,7 +8,7 @@ export const site = {
   role: "محامٍ ومستشار قانوني",
   degree: "ماجستير في القانون الخاص",
   // لما تربط دومين خاص، غيّر الرابط ده
-  url: "https://ahmed-elaraby-law.vercel.app",
+  url: "https://elaraby-law.vercel.app",
   phone: "01062524196",
   phoneDisplay: "0106 252 4196",
   whatsapp: "201062524196", // الرقم بصيغة دولية من غير +
