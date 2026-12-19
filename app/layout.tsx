@@ -1,0 +1,76 @@
+import type { Metadata, Viewport } from "next";
+import { site } from "@/lib/site";
+// الخطوط متخزنة جوه المشروع (أسرع ومش محتاجة جوجل)
+import "@fontsource/cairo/arabic-700.css";
+import "@fontsource/cairo/arabic-800.css";
+import "@fontsource/cairo/arabic-900.css";
+import "@fontsource/cairo/latin-700.css";
+import "@fontsource/cairo/latin-900.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${site.name} | محامٍ ومستشار قانوني`,
+    template: `%s | ${site.name}`,
+  },
+  description: site.description,
+  keywords: [
+    "محامي",
+    "مستشار قانوني",
+    "أحمد العربي",
+    "المستشار أحمد العربي",
+    "محامي أحوال شخصية",
+    "محامي جنائي",
+    "محامي قضايا مدنية",
+    "استشارة قانونية",
+    "محامي في مصر",
+  ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "ar_EG",
+    url: site.url,
+    siteName: site.name,
+    title: `${site.name} | محامٍ ومستشار قانوني`,
+    description: site.description,
+  },
+  robots: { index: true, follow: true },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0a0a0c",
+  width: "device-width",
+  initialScale: 1,
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Attorney",
+  name: site.name,
+  description: site.description,
+  url: site.url,
+  telephone: `+${site.whatsapp}`,
+  areaServed: "EG",
+  address: { "@type": "PostalAddress", addressCountry: "EG", streetAddress: site.address },
+  knowsLanguage: ["ar", "en"],
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ar" dir="rtl">
+      <body>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </body>
+    </html>
+  );
+}

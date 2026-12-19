@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* ====== الألوان والخطوط ====== */
+@theme {
+  --color-night-950: #050506;
+  --color-night-900: #0a0a0c;
+  --color-night-800: #121216;
+  --color-night-700: #1a1a20;
+  --color-night-600: #26262e;
+  --color-gold-300: #ecd6a4;
+  --color-gold-400: #dcbb78;
+  --color-gold-500: #c8a160;
+  --color-gold-600: #a9823f;
+  --color-base: #0a0a0c;
+  --color-base-200: #0f0f13;
+  --color-ink: #ece8e1;
+  --color-muted: #9a958d;
+  --color-wa: #1f9d55;
+
+  --font-display: "Cairo", Tahoma, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+
+  --animate-sway: sway 6s ease-in-out infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-shine: shine 5s linear infinite;
+  --animate-ping-slow: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes sway-r {
+  0%, 100% { transform: rotate(3deg); }
+  50% { transform: rotate(-3deg); }
+}
+.scale-beam { animation: sway 6s ease-in-out infinite; transform-box: view-box; transform-origin: 270px 112px; }
+.scale-pan-l { animation: sway-r 6s ease-in-out infinite; transform-box: view-box; transform-origin: 124px 162px; }
+.scale-pan-r { animation: sway-r 6s ease-in-out infinite; transform-box: view-box; transform-origin: 416px 162px; }
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes shine {
+  from { background-position: 200% center; }
+  to { background-position: -200% center; }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  @apply bg-base text-ink font-sans antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3 {
+  @apply font-display font-extrabold;
+  letter-spacing: 0;
+}
+
+::selection {
+  @apply bg-gold-400 text-night-950;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-gold-500);
+  outline-offset: 3px;
+}
+
+.text-gold-shine {
+  background: linear-gradient(90deg, #c8a160 0%, #f5e3b8 25%, #c8a160 50%, #f5e3b8 75%, #c8a160 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: var(--animate-shine);
+}
+
+.bg-grain {
+  background-image: radial-gradient(rgba(200, 161, 96, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  html { scroll-behavior: auto; }
+}
