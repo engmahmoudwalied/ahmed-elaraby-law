@@ -75,6 +75,7 @@ const jsonLd = {
   },
   hasMap: site.mapsUrl,
   knowsLanguage: ["ar", "en"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "جامعة حلوان — كلية الحقوق" },
   sameAs: [site.facebook, site.instagram],
 };
 
