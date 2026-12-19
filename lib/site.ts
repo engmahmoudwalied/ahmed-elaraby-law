@@ -12,7 +12,7 @@ export const site = {
   phone: "01062524196",
   phoneDisplay: "0106 252 4196",
   whatsapp: "201062524196", // الرقم بصيغة دولية من غير +
-  address: "قنا - أبوتشت - أمام البنك الزراعي",
+  address: "قنا - أبوتشت - خلف البنك الزراعي",
   city: "أبوتشت",
   region: "قنا",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("البنك الزراعي أبوتشت قنا"),

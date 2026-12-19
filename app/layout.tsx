@@ -68,7 +68,7 @@ const jsonLd = {
   areaServed: ["أبوتشت", "قنا", "مصر"],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "أمام البنك الزراعي",
+    streetAddress: "خلف البنك الزراعي",
     addressLocality: site.city,
     addressRegion: site.region,
     addressCountry: "EG",
