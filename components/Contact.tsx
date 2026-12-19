@@ -5,8 +5,9 @@ import { areas, site, telLink } from "@/lib/site";
 import { Icon, WhatsAppIcon } from "./Icon";
 import { Reveal } from "./Reveal";
 import { Social } from "./Social";
+import { CaseSelect } from "./CaseSelect";
 
-const types = [...areas.map((a) => a.title), "أخرى"];
+const types = [...areas.map((a) => ({ value: a.title as string, icon: a.icon as string })), { value: "أخرى", icon: "doc" }];
 
 export function Contact() {
   const [form, setForm] = useState({ name: "", phone: "", type: "", msg: "" });
@@ -93,15 +94,10 @@ export function Contact() {
                 <input id="c-phone" value={form.phone} onChange={set("phone")} type="tel" inputMode="tel" autoComplete="tel" placeholder="01xxxxxxxxx" dir="ltr" className={`${input} text-right`} />
               </label>
             </div>
-            <label className="grid gap-2 text-sm font-medium">
-              نوع القضية
-              <select id="c-type" value={form.type} onChange={set("type")} className={input}>
-                <option value="">اختر نوع القضية</option>
-                {types.map((t) => (
-                  <option key={t} value={t}>{t}</option>
-                ))}
-              </select>
-            </label>
+            <div className="grid gap-2 text-sm font-medium">
+              <span>نوع القضية</span>
+              <CaseSelect options={types} value={form.type} onChange={(v) => setForm((f) => ({ ...f, type: v }))} />
+            </div>
             <label className="grid gap-2 text-sm font-medium">
               اكتب مشكلتك باختصار
               <textarea id="c-msg" value={form.msg} onChange={set("msg")} rows={4} placeholder="مثال: عندي نزاع على عقد إيجار وعايز أعرف حقوقي" className={`${input} resize-y`} />
