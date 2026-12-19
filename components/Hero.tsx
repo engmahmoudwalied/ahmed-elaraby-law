@@ -59,7 +59,7 @@ export function Hero() {
               className="group inline-flex min-h-13 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-gold-500 px-3 text-sm font-bold sm:px-7 sm:text-base text-night-950 shadow-xl shadow-gold-500/20 transition hover:-translate-y-0.5 hover:bg-gold-400"
             >
               <WhatsAppIcon />
-              كلمني على واتساب
+              واتساب
             </a>
             <a
               href={telLink}
