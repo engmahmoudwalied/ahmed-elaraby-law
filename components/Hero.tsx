@@ -47,8 +47,8 @@ export function Hero() {
           </motion.p>
 
           <motion.p {...item(3)} className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/75 lg:mx-0">
-            استشارات قانونية وتمثيل أمام المحاكم في كل فروع القانون. نسمع مشكلتك كاملة، ونشرح لك موقفك
-            القانوني بوضوح، ونتابع قضيتك خطوة بخطوة.
+            استشارات قانونية ومرافعات أمام المحاكم الجنائية والمدنية ومحاكم الأسرة، ومجلس الدولة والقضاء
+            العسكري، إلى جانب صياغة العقود وتأسيس الشركات — بدراسة دقيقة لكل قضية ومتابعة حتى صدور الحكم.
           </motion.p>
 
           <motion.div {...item(4)} className="mx-auto mt-9 grid max-w-md grid-cols-2 gap-3 lg:mx-0 lg:flex lg:max-w-none">
