@@ -33,7 +33,8 @@ export function Contact() {
   return (
     <section id="contact" className="relative overflow-hidden bg-night-900 py-24 text-white sm:py-32">
       <div className="bg-grain absolute inset-0" />
-      <div className="absolute -bottom-40 left-1/3 size-[600px] rounded-full bg-gold-500/[0.06] blur-3xl" />
+      <div className="orb orb-a absolute -bottom-60 left-1/4 size-[700px]" />
+      <div className="orb orb-c absolute -top-40 right-0 size-[480px]" />
 
       <div className="relative mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[1fr_1.15fr]">
         <Reveal>

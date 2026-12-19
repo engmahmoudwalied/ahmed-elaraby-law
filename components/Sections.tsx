@@ -38,8 +38,9 @@ export function Facts() {
 
 export function About() {
   return (
-    <section id="about" className="py-24 sm:py-32">
-      <div className="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-2 lg:gap-20">
+    <section id="about" className="relative overflow-hidden py-24 sm:py-32">
+      <div className="orb orb-c absolute -left-40 top-20 size-[560px]" />
+      <div className="relative mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-2 lg:gap-20">
         <div>
           <Heading kicker="نبذة" title="من هو أحمد العربي" />
           <Reveal delay={0.1} className="space-y-5 text-lg leading-relaxed text-muted">
@@ -86,7 +87,8 @@ export function Areas() {
   return (
     <section id="areas" className="relative overflow-hidden border-y border-white/5 bg-night-950 py-24 text-white sm:py-32">
       <div className="bg-grain absolute inset-0" />
-      <div className="absolute -right-40 top-20 size-[500px] rounded-full bg-gold-500/[0.06] blur-3xl" />
+      <div className="orb orb-b absolute -right-40 top-10 size-[640px]" />
+      <div className="orb orb-c absolute -left-40 bottom-0 size-[520px]" />
       <div className="relative mx-auto max-w-7xl px-5">
         <Heading
           light
@@ -113,8 +115,9 @@ export function Areas() {
 
 export function Services() {
   return (
-    <section id="services" className="py-24 sm:py-32">
-      <div className="mx-auto max-w-7xl px-5">
+    <section id="services" className="relative overflow-hidden py-24 sm:py-32">
+      <div className="orb orb-a absolute -right-60 top-0 size-[620px]" />
+      <div className="relative mx-auto max-w-7xl px-5">
         <Heading kicker="الخدمات" title="إزاي أقدر أساعدك" text="من سؤال قانوني سريع إلى قضية كاملة أمام المحكمة." />
         <div className="grid gap-6 lg:grid-cols-3">
           {services.map((s, i) => (
@@ -135,8 +138,9 @@ export function Services() {
 
 export function Steps() {
   return (
-    <section id="how" className="border-y border-white/5 bg-night-800 py-24 sm:py-32">
-      <div className="mx-auto max-w-7xl px-5">
+    <section id="how" className="relative overflow-hidden border-y border-white/5 bg-night-800 py-24 sm:py-32">
+      <div className="orb orb-b absolute -left-60 -top-40 size-[600px]" />
+      <div className="relative mx-auto max-w-7xl px-5">
         <Heading kicker="خطوات التعامل" title="كيف نبدأ؟" />
         <div className="grid gap-10 md:grid-cols-4 md:gap-6">
           {steps.map((s, i) => (

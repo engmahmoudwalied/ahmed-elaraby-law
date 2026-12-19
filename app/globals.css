@@ -80,6 +80,44 @@ h1, h2, h3 {
   50% { text-shadow: 0 0 28px rgba(220, 187, 120, 0.45); }
 }
 
+/* بقع إضاءة ذهبية بتتحرك ببطء (من غير blur عشان الموبايل) */
+.orb {
+  pointer-events: none;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(200, 161, 96, 0.16) 0%, rgba(200, 161, 96, 0.06) 35%, transparent 68%);
+  will-change: transform;
+}
+.orb-a { animation: drift-a 22s ease-in-out infinite; }
+.orb-b { animation: drift-b 28s ease-in-out infinite; }
+.orb-c { animation: drift-c 18s ease-in-out infinite; opacity: 0.8; }
+@keyframes drift-a {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(120px, 60px) scale(1.12); }
+  66% { transform: translate(-80px, 100px) scale(0.92); }
+}
+@keyframes drift-b {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-140px, -80px) scale(1.18); }
+}
+@keyframes drift-c {
+  0%, 100% { transform: translate(0, 0) scale(0.9); }
+  50% { transform: translate(90px, -110px) scale(1.15); }
+}
+
+/* أشعة نور بتلف ببطء ورا الهيرو */
+.rays {
+  pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(220, 187, 120, 0.045) 0deg 6deg, transparent 6deg 22deg);
+  mask-image: radial-gradient(circle, #000 0%, transparent 60%);
+  -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 60%);
+  animation: spin 120s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* الشبكة المنقطة بتتحرك سنة */
+.bg-grain { animation: grain-move 30s linear infinite; }
+@keyframes grain-move { to { background-position: 22px 44px; } }
+
 .bg-grain {
   background-image: radial-gradient(rgba(200, 161, 96, 0.07) 1px, transparent 1px);
   background-size: 22px 22px;

@@ -18,8 +18,10 @@ export function Hero() {
     <section id="top" className="relative overflow-hidden bg-night-900 pt-28 text-white lg:pt-32">
       {/* خلفية */}
       <div className="bg-grain absolute inset-0" />
-      <div className="absolute -top-40 left-1/2 size-[720px] -translate-x-1/2 rounded-full bg-gold-500/10 blur-3xl" />
-      <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold-500/10 blur-3xl" />
+      <div className="orb orb-a absolute -top-60 left-[10%] size-[760px]" />
+      <div className="orb orb-b absolute -bottom-60 -right-40 size-[620px]" />
+      <div className="orb orb-c absolute left-[40%] top-1/3 size-[420px]" />
+      <div className="rays absolute -top-1/2 left-1/2 size-[1600px] -translate-x-1/2" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-[1.05fr_1fr]">
         <div className="pb-12 text-center lg:pb-24 lg:text-right">
