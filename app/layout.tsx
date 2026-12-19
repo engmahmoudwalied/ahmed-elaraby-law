@@ -75,6 +75,7 @@ const jsonLd = {
   },
   hasMap: site.mapsUrl,
   knowsLanguage: ["ar", "en"],
+  sameAs: [site.facebook, site.instagram],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { areas, site, telLink } from "@/lib/site";
 import { Icon, WhatsAppIcon } from "./Icon";
 import { Reveal } from "./Reveal";
+import { Social } from "./Social";
 
 const types = [...areas.map((a) => a.title), "أخرى"];
 
@@ -66,6 +67,11 @@ export function Contact() {
               </li>
             ))}
           </ul>
+
+          <div className="mt-10">
+            <small className="mb-3 block text-sm text-white/55">تابعه على السوشيال ميديا</small>
+            <Social withLabels />
+          </div>
         </Reveal>
 
         <Reveal delay={0.15}>

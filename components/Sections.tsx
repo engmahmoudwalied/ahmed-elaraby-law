@@ -1,6 +1,7 @@
 import { areas, credentials, services, site, steps, waLink } from "@/lib/site";
 import { Icon, WhatsAppIcon } from "./Icon";
 import { Reveal } from "./Reveal";
+import { Social } from "./Social";
 
 function Heading({ kicker, title, text, light }: { kicker: string; title: string; text?: string; light?: boolean }) {
   return (
@@ -172,6 +173,7 @@ export function Footer() {
         <p>
           <b className="font-display text-lg font-black text-white">{site.name}</b> — {site.degree}
         </p>
+        <Social />
         <p>© {new Date().getFullYear()} جميع الحقوق محفوظة</p>
       </div>
     </footer>

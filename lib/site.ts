@@ -16,6 +16,8 @@ export const site = {
   city: "أبوتشت",
   region: "قنا",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("البنك الزراعي أبوتشت قنا"),
+  facebook: "https://www.facebook.com/share/1GyypT336D/",
+  instagram: "https://www.instagram.com/ahmed_elaraby508",
   // ↓ مؤقت — غيّره
   hours: "السبت – الخميس، 10 ص – 8 م",
   description:
