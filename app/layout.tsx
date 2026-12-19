@@ -44,6 +44,11 @@ export const metadata: Metadata = {
     title: `${site.name} | محامٍ ومستشار قانوني`,
     description: site.description,
   },
+  twitter: {
+    card: "summary_large_image",
+    title: `${site.name} | محامٍ ومستشار قانوني`,
+    description: site.description,
+  },
   robots: { index: true, follow: true },
 };
 

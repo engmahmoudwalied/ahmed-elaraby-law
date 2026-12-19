@@ -7,8 +7,8 @@ export const site = {
   shortName: "أحمد العربي",
   role: "محامٍ ومستشار قانوني",
   degree: "ماجستير في القانون الخاص",
-  // غيّر الدومين ده للدومين الحقيقي بعد ما تشتريه
-  url: "https://ahmed-elaraby.com",
+  // لما تربط دومين خاص، غيّر الرابط ده
+  url: "https://ahmed-elaraby-law.vercel.app",
   phone: "01062524196",
   phoneDisplay: "0106 252 4196",
   whatsapp: "201062524196", // الرقم بصيغة دولية من غير +
